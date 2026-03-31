@@ -86,7 +86,7 @@ export function PhonePreview({ t }: PhonePreviewProps) {
                     <div className="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white" />
                   </div>
 
-                  <h3 className="text-white font-bold text-lg sm:text-xl mb-1">@kullaniciadi</h3>
+                  <h3 className="text-white font-bold text-lg sm:text-xl mb-1">{t.phoneUsername}</h3>
                   <p className="text-white/80 text-xs sm:text-sm mb-5 sm:mb-6">{t.phoneBio}</p>
 
                   <div className="w-full space-y-3">

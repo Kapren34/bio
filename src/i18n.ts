@@ -12,6 +12,7 @@ export const translations = {
       subtitle: 'Linklerini ekle, temanı seç, analizlerini gör, anında güncelle.',
       googlePlay: "Google Play'den indir",
       appStore: "App Store'dan indir",
+      phoneUsername: '@kullaniciadi',
       phoneBio: 'Bio metnin buraya',
       phoneLinks: ['Instagram', 'Twitter', 'YouTube', 'Website'],
     },
@@ -30,6 +31,7 @@ export const translations = {
       titleStart: 'Temalar arasında',
       titleHighlight: 'anında geçiş',
       subtitle: 'Onlarca hazır tema arasından seç, kendi tarzını yarat. Her değişiklik anında yayında.',
+      phoneUsername: '@kullaniciadi',
       phoneBio: 'Bio metnin buraya',
       themes: [
         { name: 'Ocean', links: ['Instagram', 'Twitter', 'YouTube', 'Website'] },
@@ -131,6 +133,7 @@ export const translations = {
       subtitle: 'Add your links, choose your theme, view analytics, and update instantly.',
       googlePlay: 'Download on Google Play',
       appStore: 'Download on App Store',
+      phoneUsername: '@username',
       phoneBio: 'Your bio goes here',
       phoneLinks: ['Instagram', 'Twitter', 'YouTube', 'Website'],
     },
@@ -149,6 +152,7 @@ export const translations = {
       titleStart: 'Switch between themes',
       titleHighlight: 'instantly',
       subtitle: 'Choose from ready-made themes and create your own style. Every change is live instantly.',
+      phoneUsername: '@username',
       phoneBio: 'Your bio goes here',
       themes: [
         { name: 'Ocean', links: ['Instagram', 'Twitter', 'YouTube', 'Website'] },

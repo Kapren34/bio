@@ -75,7 +75,7 @@ export function Hero({ t }: HeroProps) {
                   <div className="w-20 h-20 rounded-full bg-white" />
                 </div>
 
-                <h3 className="text-white font-bold text-xl mb-1">@kullaniciadi</h3>
+                <h3 className="text-white font-bold text-xl mb-1">{t.phoneUsername}</h3>
                 <p className="text-white/80 text-sm mb-6">{t.phoneBio}</p>
 
                 <div className="w-full space-y-3">
